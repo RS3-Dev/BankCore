@@ -1,3 +1,5 @@
+When reporting bugs check the [known issues page](known_issues.md) first. Then if your issue has not already been reported, [report it here](https://github.com/RS3-Dev/BankCore/issues).
+
 # Bank Core
 
 Bank Core lets RuneScape bank plugins share one sidebar and display their own
